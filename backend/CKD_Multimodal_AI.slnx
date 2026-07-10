@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CKD_AI_CDSS.API/CKD_AI_CDSS.API.csproj" />
+  <Project Path="CKD_AI_CDSS.Application1/CKD_AI_CDSS.Application1.csproj" Id="4720cd2c-7f25-41de-9666-8d311019bafb" />
+  <Project Path="CKD_AI_CDSS.Domain/CKD_AI_CDSS.Domain.csproj" />
+  <Project Path="CKD_AI_CDSS.Infrastructure/CKD_AI_CDSS.Infrastructure.csproj" />
+</Solution>
